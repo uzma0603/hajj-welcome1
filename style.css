@@ -403,7 +403,18 @@ body{
 =========================== */
 
 @media(max-width:768px){
+body{
 
+    background:
+    linear-gradient(rgba(255,255,255,.70),rgba(255,255,255,.70)),
+    url("images/kaaba-mobile.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:scroll;
+
+}
 .glass,
 .card{
 
